@@ -6,6 +6,7 @@ import { Card } from "@/components/ui/card"
 import { Zap, Users, BookOpen, TrendingUp, LogOut, Menu } from "lucide-react"
 import Link from "next/link"
 import { SAMPLE_USERS, SAMPLE_ROADMAPS, ADMIN_STATS } from "@/lib/sample-data"
+import { ThemeToggle } from "@/components/ui/theme-toggle"
 
 export default function AdminPage() {
   const [sidebarOpen, setSidebarOpen] = useState(true)
@@ -39,6 +40,7 @@ export default function AdminPage() {
             </div>
           </div>
           <div className="flex items-center gap-3">
+            <ThemeToggle />
             <Link href="/">
               <Button variant="outline" size="sm" className="gap-2 bg-transparent">
                 <LogOut className="w-4 h-4" />
